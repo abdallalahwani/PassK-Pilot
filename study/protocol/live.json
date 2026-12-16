@@ -1,0 +1,247 @@
+{
+  "recorded_utc": "2026-12-12T17:56:27.548134+00:00",
+  "plan": {
+    "model": "mlx-community/Qwen3-1.7B-4bit",
+    "revision": "3b1b1768f8f8cf8351c712464f906e86c2b8269e",
+    "seed": 127139,
+    "n": 32,
+    "k_min": 16,
+    "score_tolerance": "1/200",
+    "max_overshoot_fraction_of_threshold": "3/20",
+    "r": 7,
+    "batch": 2,
+    "completion_batch_size": 32,
+    "prefill_batch_size": 8,
+    "temperature": 0.7,
+    "max_tokens": {
+      "gsm8k": 192,
+      "crux": 64
+    },
+    "enable_thinking": false,
+    "blocks": [
+      {
+        "domain": "gsm8k",
+        "block": 2,
+        "indices": [
+          1060,
+          79,
+          1064,
+          979,
+          314,
+          21,
+          613,
+          654,
+          488,
+          622,
+          473,
+          136,
+          146,
+          606,
+          1207,
+          225
+        ],
+        "order": [
+          "stop",
+          "full"
+        ]
+      },
+      {
+        "domain": "crux",
+        "block": 2,
+        "indices": [
+          475,
+          390,
+          66,
+          289,
+          755,
+          643,
+          89,
+          153,
+          290,
+          269,
+          395,
+          656,
+          441,
+          634,
+          749,
+          790
+        ],
+        "order": [
+          "full",
+          "stop"
+        ]
+      },
+      {
+        "domain": "gsm8k",
+        "block": 3,
+        "indices": [
+          661,
+          629,
+          627,
+          760,
+          174,
+          1248,
+          292,
+          1223,
+          507,
+          301,
+          1269,
+          1311,
+          569,
+          431,
+          964,
+          1028
+        ],
+        "order": [
+          "full",
+          "stop"
+        ]
+      },
+      {
+        "domain": "crux",
+        "block": 3,
+        "indices": [
+          652,
+          510,
+          379,
+          247,
+          624,
+          418,
+          167,
+          334,
+          570,
+          314,
+          428,
+          210,
+          26,
+          409,
+          202,
+          566
+        ],
+        "order": [
+          "stop",
+          "full"
+        ]
+      },
+      {
+        "domain": "gsm8k",
+        "block": 1,
+        "indices": [
+          291,
+          655,
+          978,
+          1144,
+          1097,
+          1111,
+          543,
+          820,
+          470,
+          596,
+          570,
+          352,
+          275,
+          822,
+          1189,
+          1208
+        ],
+        "order": [
+          "full",
+          "stop"
+        ]
+      },
+      {
+        "domain": "crux",
+        "block": 1,
+        "indices": [
+          207,
+          351,
+          348,
+          38,
+          442,
+          625,
+          97,
+          561,
+          775,
+          708,
+          467,
+          362,
+          681,
+          285,
+          197,
+          743
+        ],
+        "order": [
+          "stop",
+          "full"
+        ]
+      },
+      {
+        "domain": "gsm8k",
+        "block": 0,
+        "indices": [
+          762,
+          632,
+          356,
+          368,
+          283,
+          687,
+          117,
+          1195,
+          1283,
+          403,
+          1035,
+          888,
+          539,
+          1255,
+          1121,
+          862
+        ],
+        "order": [
+          "stop",
+          "full"
+        ]
+      },
+      {
+        "domain": "crux",
+        "block": 0,
+        "indices": [
+          703,
+          734,
+          368,
+          313,
+          8,
+          684,
+          493,
+          427,
+          760,
+          445,
+          470,
+          235,
+          696,
+          263,
+          593,
+          456
+        ],
+        "order": [
+          "full",
+          "stop"
+        ]
+      }
+    ],
+    "dataset_hashes": {
+      "gsm8k": "3730d312f6e3440559ace48831e51066acaca737f6eabec99bccb9e4b3c39d14",
+      "crux": "8368b81047dc5014e4caf5a2f97604eff7644e0ecd7415e3ceeb184bbc2e0c96"
+    },
+    "prompts": {
+      "gsm8k": "Solve this math problem. Show a short calculation, then end with #### followed by only the final numeric answer.\n\n{question}",
+      "crux": "What value does this Python call return? Output only the exact Python literal, using quotes for strings. No explanation or code fences.\n\n{code}\n\nf({input})"
+    },
+    "grading": {
+      "gsm8k": "Last #### followed by a signed decimal at the end, optional commas and final period. Compare exact decimals with the reference. No fallback on truncation.",
+      "crux": "Parse the entire response as a Python literal using ast.literal_eval and require equal values and equal outer type."
+    },
+    "timing": "Paired wall-clock ratio, sums over blocks within domain. Include prompt formatting, tokenization, generation, decoding, grading and final synchronization. Exclude weights, warm-up and file I/O.",
+    "accuracy": "On each full bank, apply the rule offline in attempt-index order and compare with its combinatorial score. Analyze live arm disagreements separately.",
+    "inferential_scope": "Four distinct paired blocks per domain. Describe speed ratios and each block. No significance claim or population time prediction."
+  }
+}

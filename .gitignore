@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+tmp/
+study/cache/
+
+# Private configuration, download fragments, build logs and duplicate archives
+.env
+.env.*
+*.part
+*.safetensors
+study/logs/
+output/*.zip

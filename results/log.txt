@@ -1,0 +1,13 @@
+Distill expected attempts 46987.264568584214 batched [49935.254873408754, 51324.714083363724]
+DeepScaleR expected attempts 42442.282747759644 batched [45521.14629098726, 46457.46056149924]
+largest departure from the identity P @ G = U 9.020562075079397e-14
+corrected paired gap RMSE pp at k 1 8 16 32 61 64 96 128 [2.3187e-01 7.1610e-02 2.9090e-02 4.3700e-03 5.0000e-05 3.0000e-05
+ 0.0000e+00 0.0000e+00]
+uncorrected paired gap RMSE pp at k 1 8 16 32 61 64 96 128 [2.9585e-01 1.2190e-01 4.6030e-02 6.0100e-03 4.0000e-05 2.0000e-05
+ 0.0000e+00 0.0000e+00]
+first_hit paired gap RMSE pp at k 1 8 16 32 61 64 96 128 [1.13987 0.6934  0.60941 0.53886 0.44557 0.43587 0.31476 0.     ]
+Full gap range for k 61..128 in pp -1.9811320754717032 -1.239348311149291
+replays, mean draws, range 1000 89431.201 88920 89884
+corrected max abs gap error over k 1..128, in pp, median p95 max [0.18820944 0.48325765 0.85228148] high k max pp 0.00018438258252428952
+uncorrected max abs gap error over k 1..128, in pp, median p95 max [0.27111218 0.58899257 0.97095435] high k max pp 0.0001056488229123076
+beta_fit max abs gap error over k 1..128, in pp, median p95 max [0.9556701  1.55571561 1.84083414] high k max pp 0.6939052324654305

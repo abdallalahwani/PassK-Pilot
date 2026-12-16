@@ -1,0 +1,10 @@
+Sharp paired error at k=61..128: 0.0597498013 pp
+Fixed-count error there: 0.0016626967 pp
+All-order sign preservation: k=30..128 (99 budgets)
+Full gap at k=21,22: 0.04630655, -0.00870428 pp
+Expected generations: 89429.54731634 / 271360
+Accuracy-only optimum: 86517.83427250, excess 3.365448%
+Bounded unbiased lower bound: 89117.72497364, excess at most 0.349899%
+Worst accuracy-only ratio across counts: 1.091214470 at C=12
+Worst bounded unbiased ratio across counts: 1.084833969 at C=11
+P(generations >= 90454) <= 1.54360326571e-09 under independent shuffles

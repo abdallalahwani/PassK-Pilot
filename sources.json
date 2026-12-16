@@ -1,0 +1,67 @@
+{
+  "manifest": {
+    "file": "manifest.json",
+    "sha": "e2079dc5871a4216c1c460c7478241667f92affd",
+    "url": "https://raw.githubusercontent.com/YYKKCC-kevin/valoc/HEAD/data/monkey_business/manifest.json"
+  },
+  "mb0": {
+    "file": "mb0.npz",
+    "sha": "9ed15c67f0a2727e3ebf615d9122ec6c7be44b8f",
+    "url": "https://raw.githubusercontent.com/YYKKCC-kevin/valoc/HEAD/data/monkey_business/GSM8K_Llama-3-8B-Instruct.npz"
+  },
+  "mb1": {
+    "file": "mb1.npz",
+    "sha": "d27b7b4ab760c8dadbffd04e74c5dfac0c77c63a",
+    "url": "https://raw.githubusercontent.com/YYKKCC-kevin/valoc/HEAD/data/monkey_business/GSM8K_Llama-3-70B-Instruct.npz"
+  },
+  "mb2": {
+    "file": "mb2.npz",
+    "sha": "ec7bc67adb91aef83880d10df94daeb2b4f2fa0e",
+    "url": "https://raw.githubusercontent.com/YYKKCC-kevin/valoc/HEAD/data/monkey_business/MATH_Llama-3-8B-Instruct.npz"
+  },
+  "mb3": {
+    "file": "mb3.npz",
+    "sha": "5ce0904537d8d75db2b6b3014ee85746d991d8f1",
+    "url": "https://raw.githubusercontent.com/YYKKCC-kevin/valoc/HEAD/data/monkey_business/MATH_Llama-3-70B-Instruct.npz"
+  },
+  "mb4": {
+    "file": "mb4.npz",
+    "sha": "93009891f5f2325c1178865ee24e522c0f16f0b7",
+    "url": "https://raw.githubusercontent.com/YYKKCC-kevin/valoc/HEAD/data/monkey_business/MATH_Llama-3-8B.npz"
+  },
+  "mb5": {
+    "file": "mb5.npz",
+    "sha": "537bd38bc8ebd1e13a095ad7de3ab4ba9a66a1b2",
+    "url": "https://raw.githubusercontent.com/YYKKCC-kevin/valoc/HEAD/data/monkey_business/MATH_Gemma-2B.npz"
+  },
+  "mb6": {
+    "file": "mb6.npz",
+    "sha": "55c6832c856bd0c20d7743e6157d126a856047ba",
+    "url": "https://raw.githubusercontent.com/YYKKCC-kevin/valoc/HEAD/data/monkey_business/MATH_Gemma-7B.npz"
+  },
+  "mb7": {
+    "file": "mb7.npz",
+    "sha": "d1c3afe0d54c5303b6ae70b48bb4954c19fb1917",
+    "url": "https://raw.githubusercontent.com/YYKKCC-kevin/valoc/HEAD/data/monkey_business/MATH_Pythia-12B.npz"
+  },
+  "da1": {
+    "file": "da1.json",
+    "sha": "c5ffcb3f4b60d8d73426d9b1e03d024c8e3c2b8c",
+    "url": "https://raw.githubusercontent.com/nepersoned/priors-not-policies/HEAD/colab/live_samples_small.json"
+  },
+  "da2": {
+    "file": "da2.json",
+    "sha": "f0a6c00e0e530200665a0efa2607bbba58ed7788",
+    "url": "https://raw.githubusercontent.com/nepersoned/priors-not-policies/HEAD/colab/live_samples_7b.json"
+  },
+  "ds0": {
+    "file": "ds0.json",
+    "sha": "dba1962ec31ca51072bcf84cd7e221c68d55c39b",
+    "url": "https://raw.githubusercontent.com/cafferychen777/passk-inference/HEAD/examples/deepscaler32k/base.jsonl"
+  },
+  "ds1": {
+    "file": "ds1.json",
+    "sha": "c26d32ed5d48113c6cc695ef4f77deec80242cda",
+    "url": "https://raw.githubusercontent.com/cafferychen777/passk-inference/HEAD/examples/deepscaler32k/rl.jsonl"
+  }
+}

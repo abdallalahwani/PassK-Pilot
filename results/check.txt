@@ -1,0 +1,6 @@
+Exact small cases passed for 67578 string / r / k combinations
+Exact conditional identity verified for every c,k at n=128, r=12
+Worst-case paired absolute error, simple upper bound, percentage points 0.09657642409932879
+Every k=61..128 point-estimate sign preserved under all possible orders
+Numerical union bound at 1.5 pp over all 128 gaps 0.017682111536001476
+Independent explicit random order check passed. Largest high-k gap error in pp 4.23842464631938e-05
